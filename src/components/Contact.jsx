@@ -4,10 +4,7 @@ import "./Contact.css";
 
 export const Contact = () => {
   const handleDownloadResume = () => {
-    window.open(
-      "D:\\prameesha_portfolio_app\\Prameesha_P_Resume.pdf",
-      "_blank",
-    );
+    window.open("/Prameesha_P_Resume.pdf", "_blank");
   };
 
   const contactLinks = [
