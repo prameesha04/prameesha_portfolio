@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #030712;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+.navbar h2 {
+  color: #8B5CF6;
+}
+
+.links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 50px;
+  align-items: center;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+}
+
+.small {
+  color: gray;
+}
+
+.hero-right img {
+  width: 250px;
+  border-radius: 20px;
+}
+
+/* BUTTONS */
+.buttons button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #8B5CF6;
+  color: white;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 50px;
+}
+
+/* PROJECT GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
