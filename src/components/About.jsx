@@ -1,4 +1,3 @@
-import React from "react";
 import { Code, Sparkles } from "lucide-react";
 import "./About.css";
 
@@ -23,36 +22,32 @@ export const About = () => {
               I'm a passionate{" "}
               <strong>Computer Science and Business Systems</strong> student at
               Sri Eshwar College of Engineering with a{" "}
-              <strong>CGPA of 8.92</strong>. My expertise lies in building
-              innovative full-stack applications powered by cutting-edge AI
-              technologies.
+              <strong>CGPA of 9.12</strong> and Department Topper through the
+              fourth semester. I focus on software engineering, full-stack
+              development, and practical AI applications.
             </p>
             <p className="about-text">
               Currently exploring{" "}
               <strong>
                 Agentic AI systems, RAG architectures, and LangChain
               </strong>{" "}
-              to create intelligent solutions that solve real-world problems.
-              With a strong foundation in the MERN stack, Spring Boot, and cloud
-              technologies, I specialize in developing scalable,
-              production-ready applications.
+              alongside cloud technologies. I build applications with React,
+              Spring Boot, and modern backend APIs, grounded in data structures,
+              algorithms, and problem solving.
             </p>
             <p className="about-text">
               As a{" "}
               <strong>
-                Top 200 finalist in Flipkart's Girls Wanna Code 7.0
+                Top Scholar Mentee in Flipkart's Girls Wanna Code 7.0
               </strong>{" "}
-              and an active problem solver with <strong>360+ LeetCode</strong>{" "}
-              and <strong>1050+ SkillRack</strong> solutions, I bring a
-              competitive edge to every project. My work spans from coastal
-              safety applications to AI-powered chatbots, always with a focus on
-              innovation and impact.
+              with <strong>500+ LeetCode</strong> problems solved, I bring a
+              problem-solving mindset to projects ranging from coastal and
+              family safety platforms to AI-powered applications.
             </p>
             <p className="about-text">
-              I'm driven by the intersection of AI and software engineering,
-              constantly learning and building projects that push technological
-              boundaries. Open to exciting opportunities in full-stack
-              development, AI engineering, and cloud computing.
+              My recent work includes AI and cloud internships focused on
+              retrieval-augmented generation, multi-agent workflows, and
+              full-stack software engineering.
             </p>
           </div>
         </div>

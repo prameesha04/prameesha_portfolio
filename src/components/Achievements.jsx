@@ -1,16 +1,29 @@
-import React from "react";
-import { Trophy, Award, Code, Users } from "lucide-react";
+import { Trophy, Award, Users } from "lucide-react";
 import "./Achievements.css";
 
 export const Achievements = () => {
   const achievements = [
     {
       icon: <Trophy size={24} />,
-      title: "Flipkart Girls Wanna Code 7.0",
+      title: "Flipkart Girls Wanna Code 7.0 – Top Scholar Mentee",
       description:
-        "Selected among Top 200 participants nationwide, completed intensive 1:1 mentorship program with DSA masterclasses",
+        "Recognized as a Top Scholar Mentee in the national program. The existing portfolio also records selection among the Top 200 participants and completion of 1:1 mentorship and DSA masterclasses.",
       year: "2026",
       type: "Mentorship",
+    },
+    {
+      icon: <Trophy size={24} />,
+      title: "ICPC AlgoQueen",
+      description: "Achieved Global Rank 306.",
+      year: "2026",
+      type: "Competitive Programming",
+    },
+    {
+      icon: <Award size={24} />,
+      title: "AICCI'26 National Startup Summit",
+      description: "Named a Top 10 Finalist.",
+      year: "2026",
+      type: "Competition",
     },
     {
       icon: <Award size={24} />,
@@ -32,16 +45,30 @@ export const Achievements = () => {
       icon: <Award size={24} />,
       title: "Youth Astronomy & Space Science Congress",
       description:
-        "Won at State Level competition, demonstrating excellence in space science research",
-      year: "2025",
+        "State-level winner in the Astro Game Development Event.",
+      year: "2026",
       type: "Competition",
     },
     {
-      icon: <Trophy size={24} />,
-      title: "Astro Game Development Event",
-      description: "Winner in space-themed game development competition",
-      year: "2025",
-      type: "Competition",
+      icon: <Award size={24} />,
+      title: "LeetCode",
+      description: "Solved 500+ problems with a maximum rating of 1622.",
+      year: "",
+      type: "Competitive Programming",
+    },
+    {
+      icon: <Award size={24} />,
+      title: "Codeforces",
+      description: "Solved 40+ problems.",
+      year: "",
+      type: "Competitive Programming",
+    },
+    {
+      icon: <Award size={24} />,
+      title: "HackerRank",
+      description: "Earned a 3-star rating in SQL.",
+      year: "",
+      type: "Competitive Programming",
     },
     {
       icon: <Users size={24} />,
@@ -54,8 +81,23 @@ export const Achievements = () => {
   ];
 
   const certifications = [
-    { name: "C and C++ Training", issuer: "IIT Bombay", year: "2024" },
     { name: "Problem Solving using C", issuer: "NPTEL", year: "2025" },
+    {
+      name: "Design Thinking: A Primer",
+      issuer: "NPTEL",
+      distinction: "Elite 76%",
+    },
+    {
+      name: "Introduction to Industry 4.0 and Industrial Internet of Things",
+      issuer: "NPTEL",
+      distinction: "Elite 78%",
+    },
+    { name: "Modern MERN Stack", issuer: "Udemy" },
+    {
+      name: "Journey to Cloud: Envisioning Your Solution",
+      issuer: "IBM SkillsBuild",
+    },
+    { name: "C and C++ Training", issuer: "IIT Bombay", year: "2024" },
     { name: "Python for Beginners", issuer: "Simplilearn", year: "2025" },
     { name: "SQL for Beginners", issuer: "SoloLearn", year: "2025" },
     { name: "Java Oracle Certification", issuer: "Oracle", year: "2025" },
@@ -65,9 +107,21 @@ export const Achievements = () => {
   const codingStats = [
     {
       platform: "LeetCode",
-      count: "360+",
+      count: "500+",
       label: "Problems Solved",
       color: "#FFA116",
+    },
+    {
+      platform: "LeetCode",
+      count: "1622",
+      label: "Maximum Rating",
+      color: "#facc15",
+    },
+    {
+      platform: "Codeforces",
+      count: "40+",
+      label: "Problems Solved",
+      color: "#60a5fa",
     },
     {
       platform: "SkillRack",
@@ -80,6 +134,12 @@ export const Achievements = () => {
       count: "275",
       label: "Bronze Badges",
       color: "#CD7F32",
+    },
+    {
+      platform: "HackerRank",
+      count: "3-star",
+      label: "SQL",
+      color: "#4ade80",
     },
   ];
 
@@ -119,7 +179,9 @@ export const Achievements = () => {
               <div className="achievement-content">
                 <div className="achievement-header">
                   <span className="achievement-type">{achievement.type}</span>
-                  <span className="achievement-year">{achievement.year}</span>
+                  {achievement.year && (
+                    <span className="achievement-year">{achievement.year}</span>
+                  )}
                 </div>
                 <h3 className="achievement-title">{achievement.title}</h3>
                 <p className="achievement-description">
@@ -142,7 +204,10 @@ export const Achievements = () => {
                 <div className="cert-name">{cert.name}</div>
                 <div className="cert-details">
                   <span className="cert-issuer">{cert.issuer}</span>
-                  <span className="cert-year">{cert.year}</span>
+                  {cert.distinction && (
+                    <span className="cert-distinction">{cert.distinction}</span>
+                  )}
+                  {cert.year && <span className="cert-year">{cert.year}</span>}
                 </div>
               </div>
             ))}

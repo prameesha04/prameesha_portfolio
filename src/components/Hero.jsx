@@ -1,4 +1,3 @@
-import React from "react";
 import { Download, Sparkles } from "lucide-react";
 import "./Hero.css";
 import profilePic from "../assets/prameesha.JPG";
@@ -25,13 +24,17 @@ export const Hero = () => {
             Hi, I'm <span className="gradient-text">Prameesha P</span>
           </h1>
 
-          <h2 className="hero-subtitle">AI-Powered Full Stack Developer</h2>
+          <h2 className="hero-subtitle">
+            CSBS Student | Software & AI Developer
+          </h2>
 
           <p className="hero-description">
-            Agentic AI Learner • Cloud Computing Enthusiast • Problem Solver
+            Software engineering • AI & cloud • Full-stack development
           </p>
 
-          <h2 className="hero-subtitle">TOP 200 IN GWC 7.0 FLIPKART</h2>
+          <h2 className="hero-subtitle">
+            Top Scholar Mentee | Flipkart Girls Wanna Code 7.0
+          </h2>
           <div className="hero-buttons">
             <button onClick={scrollToProjects} className="btn-primary">
               View Projects
@@ -44,17 +47,17 @@ export const Hero = () => {
 
           <div className="hero-stats">
             <div className="stat-item">
-              <div className="stat-number">360+</div>
+              <div className="stat-number">500+</div>
               <div className="stat-label">LeetCode Problems</div>
             </div>
             <div className="stat-divider"></div>
             <div className="stat-item">
-              <div className="stat-number">1050+</div>
-              <div className="stat-label">SkillRack Problems</div>
+              <div className="stat-number">306</div>
+              <div className="stat-label">ICPC AlgoQueen Rank</div>
             </div>
             <div className="stat-divider"></div>
             <div className="stat-item">
-              <div className="stat-number">8.92</div>
+              <div className="stat-number">9.12</div>
               <div className="stat-label">CGPA</div>
             </div>
           </div>

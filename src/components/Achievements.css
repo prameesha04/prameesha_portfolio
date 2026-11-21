@@ -139,6 +139,8 @@
 
 .cert-details {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
   justify-content: space-between;
   align-items: center;
 }
@@ -146,6 +148,12 @@
 .cert-issuer {
   font-size: 0.9375rem;
   color: #a78bfa;
+  font-weight: 500;
+}
+
+.cert-distinction {
+  font-size: 0.875rem;
+  color: #4ade80;
   font-weight: 500;
 }
 
@@ -172,5 +180,4 @@
     font-size: 2.5rem;
   }
 }
-
 

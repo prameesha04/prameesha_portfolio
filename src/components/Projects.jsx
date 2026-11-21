@@ -1,4 +1,3 @@
-import React from "react";
 import * as Icon from "lucide-react";
 import "./Projects.css";
 
@@ -25,11 +24,35 @@ export const Projects = () => {
     {
       name: "FAMGUARD+ – Family Safety Tracker",
       description:
-        "Comprehensive real-time family safety platform with live location tracking, instant SOS alerts, and secure messaging to ensure quick emergency response and peace of mind",
-      tech: ["React.js", "Spring Boot", "PostgreSQL", "Real-time Tracking"],
+        "Full-stack family safety platform combining real-time location tracking, SOS alerts, family communication, and health monitoring. Engineered 29 REST API endpoints across 11 Spring Boot controllers with a layered Controller–Service–Repository architecture and 9 JPA repositories for authentication, family management, location tracking, and messaging.",
+      tech: [
+        "React.js",
+        "Spring Boot 3.2.3",
+        "Java",
+        "PostgreSQL",
+        "Spring Data JPA",
+        "Real-time Tracking",
+      ],
       category: "Full Stack",
       year: "2026",
       github: "https://github.com/prameesha04",
+    },
+    {
+      name: "InterviewX – AI-Powered Interview Trainer",
+      description:
+        "Flask-based AI interview platform that builds role-specific questions from candidate profiles using IBM Granite through watsonx.ai REST APIs. Uses LangChain and ChromaDB for retrieval-augmented generation, and evaluates answers to surface skill gaps and provide personalized feedback.",
+      tech: [
+        "Flask",
+        "IBM watsonx.ai",
+        "IBM Granite",
+        "IBM Cloud",
+        "LangChain",
+        "ChromaDB",
+        "REST APIs",
+        "HTML/CSS/JavaScript",
+      ],
+      category: "AI",
+      year: "2026",
     },
     {
       name: "ASTROQUEST – Space Explorer Galaxy",
@@ -87,15 +110,17 @@ export const Projects = () => {
                   </span>
                   <span className="project-year">{project.year}</span>
                 </div>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                  aria-label="View on GitHub"
-                >
-                  <Icon.GitBranch size={20} />
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                    aria-label="View on GitHub"
+                  >
+                    <Icon.GitBranch size={20} />
+                  </a>
+                )}
               </div>
 
               <h3 className="project-name">{project.name}</h3>

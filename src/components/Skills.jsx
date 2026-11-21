@@ -1,4 +1,3 @@
-import React from "react";
 import { Code2, Database, Cloud, Cpu, Wrench, Brain } from "lucide-react";
 import "./Skills.css";
 
@@ -7,17 +6,32 @@ export const Skills = () => {
     {
       title: "Programming Languages",
       icon: <Code2 size={24} />,
-      skills: ["C", "C++", "Python", "Java", "JavaScript"],
+      skills: ["Java", "Python", "C++", "JavaScript", "SQL", "C"],
     },
     {
       title: "Frameworks & Libraries",
       icon: <Cpu size={24} />,
-      skills: ["React.js", "Node.js", "Express.js", "Spring Boot", "LangChain"],
+      skills: [
+        "Spring Boot",
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "React.js",
+        "React Native",
+        "LangChain",
+        "LangGraph",
+      ],
     },
     {
       title: "Databases",
       icon: <Database size={24} />,
-      skills: ["MongoDB", "PostgreSQL", "SQL", "FAISS Vector DB"],
+      skills: [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "FAISS Vector DB",
+        "ChromaDB",
+      ],
     },
     {
       title: "AI & Machine Learning",
@@ -35,8 +49,9 @@ export const Skills = () => {
       title: "Tools & Platforms",
       icon: <Wrench size={24} />,
       skills: [
-        "VSCode",
+        "Git",
         "GitHub",
+        "VSCode",
         "Jupyter Notebook",
         "Ollama",
         "Streamlit",
@@ -46,7 +61,14 @@ export const Skills = () => {
     {
       title: "Core Concepts",
       icon: <Cloud size={24} />,
-      skills: ["DSA", "DBMS", "OOP", "DAA", "Full Stack Development"],
+      skills: [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming",
+        "DBMS",
+        "Operating Systems",
+        "Computer Networks",
+        "Full Stack Development",
+      ],
     },
   ];
 
